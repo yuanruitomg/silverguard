@@ -1,0 +1,6 @@
+{
+  "name": "SilverGuard Onboarding",
+  "description": "Onboarding and device setup flow for SilverGuard, your friendly kitchen assistant for food safety.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": []
+}
